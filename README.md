@@ -13,12 +13,6 @@ I'm open to entry-level SOC and blue-team roles and cybersecurity internships.
 | [PhishGuard AI](https://github.com/kirtanmaniar06-hub/PhishGuard-AI) | Analyses suspicious URLs and emails with heuristic checks and VirusTotal threat intelligence. | Python, FastAPI, React, TypeScript |
 | [NexGuard](https://github.com/areebaf29/SIH-26145) | Smart India Hackathon 2026 team project on passive network monitoring and forensic evidence handling. | Contributed to architecture and workflow design |
 
-**PhishGuard AI demo**
-
-![PhishGuard AI demo showing a sample URL scan and heuristic verdict](assets/phishguard-ai-demo.gif)
-
-*Animated preview with a fictional URL and a sample verdict.*
-
 ## 🛡️ Practical experience
 
 | Academic lab | What I worked on | Tools and methods |
