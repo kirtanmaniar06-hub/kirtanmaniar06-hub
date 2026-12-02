@@ -19,7 +19,7 @@ I'm open to entry-level SOC and blue-team roles and cybersecurity internships.
 | --- | --- | --- |
 | SIEM monitoring | Enrolled a Windows endpoint and analysed logs from simulated account-creation events. | Wazuh, VMware |
 | Network segmentation | Configured VLANs and ACLs, then tested traffic restrictions in simulation. | Cisco Packet Tracer |
-| Digital forensics | Practised data recovery and wrote five academic case reports on evidence documentation and hash verification. | Recuva, forensic hashing |
+| Digital forensics | Practised data recovery and wrote five academic case reports on evidence documentation and hash verification. | Recuva, EaseUS Data Recovery Wizard, Stellar Data Recovery, Cyber Octopus IPDR Analyzer, MOBILedit Forensic, forensic hashing |
 
 ## 🎓 Education
 
