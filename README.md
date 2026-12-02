@@ -1,56 +1,46 @@
-<div align="center">
+![Kirtan Maniar — Security Operations, Blue Team, and Digital Forensics](assets/profile-banner.svg)
 
-# Kirtan Maniar
+## 👋 About me
 
-**MCA · Cyber Security & Digital Forensics | Aspiring SOC Analyst**
+I'm Kirtan, an **MCA student in Cyber Security & Digital Forensics** and an aspiring **SOC Analyst**. I build defensive security tools and practise investigating alerts, phishing indicators, and digital evidence.
 
-I build defensive security projects and use hands-on labs to practise alert triage, phishing analysis, and digital forensics.
+I'm open to entry-level SOC and blue-team roles and cybersecurity internships.
 
-[![GitHub](https://img.shields.io/badge/GitHub-kirtanmaniar06--hub-1E3A8A?style=flat-square&logo=github&logoColor=white)](https://github.com/kirtanmaniar06-hub)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E3A8A?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/kirtan-maniar-757aa3241)
+## 📚 Projects
 
-[Projects](#featured-projects) · [Security labs](#security-labs) · [Certifications](#certifications) · [Toolbox](#toolbox)
+| Project | What it does | Stack or contribution |
+| --- | --- | --- |
+| [PhishGuard AI](https://github.com/kirtanmaniar06-hub/PhishGuard-AI) | Analyses suspicious URLs and emails with heuristic checks and VirusTotal threat intelligence. | Python, FastAPI, React, TypeScript |
+| [NexGuard](https://github.com/areebaf29/SIH-26145) | Smart India Hackathon 2026 team project on passive network monitoring and forensic evidence handling. | Contributed to architecture and workflow design |
 
-</div>
+## 🛡️ Practical experience
 
-## Featured projects
+| Academic lab | What I worked on | Tools and methods |
+| --- | --- | --- |
+| SIEM monitoring | Enrolled a Windows endpoint and analysed logs from simulated account-creation events. | Wazuh, VMware |
+| Network segmentation | Configured VLANs and ACLs, then tested traffic restrictions in simulation. | Cisco Packet Tracer |
+| Digital forensics | Practised data recovery and wrote five academic case reports on evidence documentation and hash verification. | Recuva, forensic hashing |
 
-### [PhishGuard AI](https://github.com/kirtanmaniar06-hub/PhishGuard-AI)
+## 🎓 Education
 
-A web app for reviewing suspicious URLs and emails. It combines heuristic checks with VirusTotal threat intelligence and displays the results in a React dashboard.
+- **MCA in Cyber Security & Digital Forensics** · Ajeenkya DY Patil University · Expected April 2027
+- **Bachelor of Computer Applications** · Bhakti Kavi Narsinh Mehta University
 
-`FastAPI` `React` `TypeScript` `VirusTotal API`
+## 📜 Certifications
 
-### [Cassandra Cloud Backup](https://github.com/kirtanmaniar06-hub/cassandra-cloud-backup)
+- **Certified Cyber Security Analyst (C3SA)** · CyberWarfare Labs
+- **Certified Blue Team Fundamentals (BTF)** · CyberWarfare Labs
 
-An academic lab that uses Apache Cassandra in Docker to log backup snapshots, track their status, and query backup metadata. Includes CQL queries and screenshots of the results.
+## 🛠️ Tools I use
 
-`Apache Cassandra` `Docker` `CQL`
+![Wazuh](https://img.shields.io/badge/Wazuh-1475B2?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-293137?style=for-the-badge&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-C74128?style=for-the-badge&logo=git&logoColor=white)
 
-### [NexGuard](https://github.com/areebaf29/SIH-26145)
+## 🔗 Connect
 
-I contributed to the architecture and workflow design for a Smart India Hackathon 2026 team project on passive network monitoring and forensic evidence handling.
-
-`Smart India Hackathon 2026` `Team project` `Architecture and workflow design`
-
-## Security labs
-
-- **SIEM monitoring** — Deployed Wazuh in VMware, enrolled a Windows endpoint, and reviewed logs from simulated account-creation events.
-- **Network segmentation** — Configured VLANs and ACLs in Cisco Packet Tracer and tested traffic restrictions in simulation.
-- **Digital forensics** — Practised data recovery and wrote five academic case reports covering evidence documentation and hash verification.
-
-## Certifications
-
-- Certified Cyber Security Analyst (C3SA) · CyberWarfare Labs
-- Certified Blue Team Fundamentals (BTF) · CyberWarfare Labs
-
-## Toolbox
-
-![Wazuh](https://img.shields.io/badge/Wazuh-1E3A8A?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-1E3A8A?style=flat-square&logo=wireshark&logoColor=white)
-![VirusTotal](https://img.shields.io/badge/VirusTotal-1E3A8A?style=flat-square&logo=virustotal&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1E3A8A?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-1E3A8A?style=flat-square&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-1E3A8A?style=flat-square&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1E3A8A?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1E3A8A?style=flat-square&logo=git&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0966C2?style=for-the-badge)](https://linkedin.com/in/kirtan-maniar-757aa3241)
