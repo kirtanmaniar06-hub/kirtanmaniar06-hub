@@ -2,6 +2,12 @@
   <img src="assets/profile-banner.svg" width="600" alt="Kirtan Maniar — Security Operations, Blue Team, and Digital Forensics" />
 </p>
 
+<h2 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" width="30" height="30" alt="" /> I’m Kirtan Maniar</h2>
+
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="600" alt="Animated pixel art of a developer at a retro computer" />
+</p>
+
 ## 👋 About me
 
 I'm Kirtan, an **MCA student in Cyber Security & Digital Forensics** and an aspiring **SOC Analyst**. I build defensive security tools and practise investigating alerts, phishing indicators, and digital evidence.
