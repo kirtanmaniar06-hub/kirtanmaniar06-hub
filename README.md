@@ -2,10 +2,6 @@
   <img src="assets/profile-banner.svg" width="600" alt="Kirtan Maniar — Security Operations, Blue Team, and Digital Forensics" />
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=kirtanmaniar06-hub&amp;theme=github-dark&amp;mode=dark" width="600" alt="Animated GitSkins profile card for Kirtan Maniar" />
-</p>
-
 ## 👋 About me
 
 I'm Kirtan, an **MCA student in Cyber Security & Digital Forensics** and an aspiring **SOC Analyst**. I build defensive security tools and practise investigating alerts, phishing indicators, and digital evidence.
