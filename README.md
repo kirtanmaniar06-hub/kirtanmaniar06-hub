@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/profile-banner.svg" width="600" alt="Kirtan Maniar — Security Operations, Blue Team, and Digital Forensics" />
-</p>
-
 <h2 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" width="30" height="30" alt="" /> I’m Kirtan Maniar</h2>
 
 <p align="center">
