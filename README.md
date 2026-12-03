@@ -1,4 +1,6 @@
-![Kirtan Maniar — Security Operations, Blue Team, and Digital Forensics](assets/profile-banner.svg)
+<p align="center">
+  <img src="assets/profile-banner.svg" width="600" alt="Kirtan Maniar — Security Operations, Blue Team, and Digital Forensics" />
+</p>
 
 ## 👋 About me
 
