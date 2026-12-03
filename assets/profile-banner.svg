@@ -1,30 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="280" viewBox="0 0 1120 280" role="img" aria-labelledby="title desc">
-  <title id="title">Kirtan Maniar</title>
-  <desc id="desc">Security Operations, Blue Team, and Digital Forensics</desc>
-  <defs>
-    <linearGradient id="background" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090F20"/>
-      <stop offset="100%" stop-color="#142F46"/>
-    </linearGradient>
-    <linearGradient id="trace" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#55F0D0"/>
-      <stop offset="100%" stop-color="#67A9FF"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#85B7CF" stroke-opacity=".13"/>
-    </pattern>
-    <clipPath id="edge"><rect width="1120" height="280" rx="24"/></clipPath>
-  </defs>
-  <g clip-path="url(#edge)">
-    <rect width="1120" height="280" fill="url(#background)"/>
-    <path d="M725 0H1120V280H655Z" fill="url(#grid)"/>
-    <path d="M722 0L650 280" fill="none" stroke="#70ACC3" stroke-opacity=".22"/>
-    <path d="M650 206H752L776 178H850L881 147H966L1006 108H1120M760 90H815L842 62H1012L1040 90H1120M855 235H1012L1052 196H1120" fill="none" stroke="#70ACC3" stroke-opacity=".35" stroke-width="2"/>
-    <g fill="#68DFDD" opacity=".72"><circle cx="752" cy="206" r="4"/><circle cx="842" cy="62" r="4"/><circle cx="1012" cy="235" r="4"/></g>
-    <path d="M900 74L954 95V138C954 171 935 196 900 213C865 196 846 171 846 138V95Z" fill="#10283C" stroke="url(#trace)" stroke-width="3"/>
-    <path d="M863 140H880L891 121L903 158L917 134L925 140H938" fill="none" stroke="url(#trace)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M64 79H128" fill="none" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round"/>
-    <text x="62" y="155" fill="#F3F8FF" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700">Kirtan Maniar</text>
-    <text x="66" y="198" fill="#B8CCD9" font-family="Segoe UI, Arial, sans-serif" font-size="22">Security Operations &#183; Blue Team &#183; Digital Forensics</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" aria-label="Kirtan Maniar animated header and map of academic security labs">
+<style>
+text{font-family:Arial,sans-serif;fill:#EBF3ED}.small{font:16px Consolas,monospace;fill:#AEC4B5}.wire{fill:none;stroke:#4DE586;stroke-width:2;stroke-dasharray:1;stroke-dashoffset:0}.node{fill:#19241E;stroke:#374C3F}
+@media(prefers-reduced-motion:no-preference){.wire{animation:draw 1.4s ease-out .4s backwards}.name{animation:rise .8s ease-out backwards}.labs{animation:rise .7s ease-out 1.25s backwards}.sweep{transform-origin:685px 75px;animation:rotate 4s linear 1}.pulse{animation:blink 1.4s ease 2}}
+@keyframes draw{from{stroke-dashoffset:1}}@keyframes rise{from{opacity:0;transform:translateY(9px)}}@keyframes rotate{from{transform:rotate(-360deg)}}@keyframes blink{50%{opacity:.3}}
+</style>
+<rect width="800" height="340" rx="18" fill="#101714"/>
+<text class="name" x="35" y="69" font-size="47" font-weight="700">Kirtan Maniar</text><text x="37" y="103" class="small">Security operations · Digital forensics</text>
+<g fill="none" stroke="#597362"><circle cx="685" cy="75" r="44"/><circle cx="685" cy="75" r="24"/></g><path class="sweep" d="M685 75l24-37a44 44 0 0 1 18 24Z" fill="#4DE586" opacity=".7"/>
+<path d="M35 139H765" stroke="#324038"/><text x="36" y="181" font-size="22">Academic labs</text>
+<g class="wire"><path pathLength="1" d="M45 217H680"/><path pathLength="1" d="M145 217v25m251-25v25m247-25v25"/></g>
+<circle class="pulse" cx="45" cy="217" r="5" fill="#4DE586"/>
+<g class="labs"><rect class="node" x="35" y="243" width="220" height="61" rx="8"/><rect class="node" x="277" y="243" width="235" height="61" rx="8"/><rect class="node" x="534" y="243" width="230" height="61" rx="8"/><g font-size="19" text-anchor="middle"><text x="145" y="280">SIEM monitoring</text><text x="395" y="280">Network segmentation</text><text x="649" y="280">Digital forensics</text></g></g></svg>
